@@ -1,7 +1,29 @@
 .socialmedialogos{
   color: black;
-
+font-size: large;
+margin-left: 10px;
 }
 .socialmedialogos:hover{
+  cursor: pointer;
+}
+
+#emailmebtn{
+  background-color: black;
+  color: white;
+  font-weight: bold;
+}
+#emailmebtn:hover{
+  background-color: rgb(242, 87, 87);
+ 
+}
+
+.footerheading{
+  font-weight: bold;
+  color: black;
+  font-size: large;
+}
+
+.footercontents{
+  color: rgb(95, 92, 92);
   cursor: pointer;
 }
